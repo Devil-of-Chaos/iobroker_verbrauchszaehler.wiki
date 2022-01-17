@@ -32,11 +32,13 @@ Ab Version 1.0.7 wird bei einem Tages/Wochen/Monats/...-wechsel der "alte" Wert 
 Möchte man diese Funktion nicht haben, müssen die Variablen im "USER ANPASSUNGEN" Bereich auf 0 gesetzt werden:
 
 
-`var dayPeriod = 0;`
-`var weekPeriod = 0;`
-`var monthPeriod = 0;`
-`var quarterPeriod = 0;`
-`var yearPeriod = 0;`
+```
+var dayPeriod = 0;
+var weekPeriod = 0;
+var monthPeriod = 0;
+var quarterPeriod = 0;
+var yearPeriod = 0;
+```
 
 
 ***
@@ -60,17 +62,22 @@ Ein neuer Arbeitspreis + Grundpreis kann innerhalb des Jahres angegeben werden. 
 * Preis.neu.Grundpreis
 * Preis.neu.Datum
 Geräte können ihren eigenen Strompreis haben. Diese Funktion ist standardmäßig deaktiviert (damit die Datenpunkte nicht unnötig erstellt werden). Kann aber über die globale Variable aktiviert werden:
-`var enable_unterschiedlichePreise = false;`
+
+```
+var enableDifferentPrices = false;
+```
 
 Geräte mit eigenem Strompreis haben ebenfalls die Funktion Arbeitspreis + Grundpreis innerhalb des Jahres zu ändern.
 
 Es ist möglich eigene Datenpunkte anzugeben, die nicht über die Selectoren von ioBroker gefunden werden. Beispiel:
 
-`var eigeneDatenpunkte = [`
-    `// Beispiel:`
-    `// ['Datenpunkt', 'Aliasname'],`
+```
+var customData = [
+    // Beispiel:
+    // ['Datenpunkt', 'Aliasname'],
     
-    `// [ 'hm-rpc.2.NEQ0861663.1.ENERGY_COUNTER', 'Stromzaehler:1.ENERGY_COUNTER' ],`
-    `// [ 'javascript.1.MeinePower', 'MeinSonoff' ],`
-    `// [ 'javascript.1.MeinePower2', 'Sonoff.MeinZweiterSonoff' ],`
-`];`
+    // [ 'hm-rpc.2.NEQ0861663.1.ENERGY_COUNTER', 'Stromzaehler:1.ENERGY_COUNTER' ],
+    // [ 'javascript.1.MeinePower', 'MeinSonoff' ],
+    // [ 'javascript.1.MeinePower2', 'Sonoff.MeinZweiterSonoff' ],
+];
+```
